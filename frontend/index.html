@@ -1,0 +1,84 @@
+<!-- Used Figma Make and Chat GPT to make frontend look nice -->
+
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Trend Recommender Lab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ffb6c9, #ffb86c);
+    }
+    .container {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px 20px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      text-align: center;
+    }
+    .row {
+      margin: 10px 0;
+    }
+    #status {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: #6b7280;
+      min-height: 18px;
+    }
+    button {
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff6fb2, #ec4899);
+      color: white;
+      font-weight: 600;
+    }
+    button:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+    strong {
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Trend Recommender Lab</h1>
+
+    <div class="row">
+      <p><strong>Step 1:</strong> Choose an image</p>
+      <!-- THIS is what you click to open the file picker -->
+      <input type="file" id="image-input" accept="image/*" />
+    </div>
+
+    <div class="row">
+      <p><strong>Step 2:</strong> Generate caption &amp; hashtags</p>
+      <button id="generate-btn">Generate</button>
+    </div>
+
+    <div id="status"></div>
+
+    <h2>Result</h2>
+    <p><strong>Caption:</strong> <span id="caption"></span></p>
+    <p><strong>Hashtags:</strong> <span id="hashtags"></span></p>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

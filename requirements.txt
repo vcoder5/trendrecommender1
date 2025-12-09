@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch==2.2.2
+transformers<4.48.0
+numpy<2.0
+pillow
+openai>=1.0.0
+pydantic
+beautifulsoup4
+requests
+gradio
